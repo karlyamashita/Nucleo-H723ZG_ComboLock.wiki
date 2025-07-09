@@ -14,6 +14,9 @@ For demonstration, I'm only lighting up 3 color LED's.
 * Amber = in Programming state.
 
 
+***
+
+
 The combination value can be customized from 1 `digit` to up to hmm, `4,294,967,296` `digits`, lol.<br>
 For this project demonstration, we'll use a 4 digit value. Each digit can have a value from 0-256 and does not have to be 0-9. 
 
