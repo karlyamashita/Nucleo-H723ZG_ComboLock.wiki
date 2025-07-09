@@ -28,17 +28,22 @@ For example;
 * 3rd digit = 2
 * 4th digit = 1 
 
-On a typical 10 keypad with 4 digit combination, you'll only get 10,000 different possible combinations. Or values 0000-9999<br>
-Because I've customized slots to go up to 15, it is essentially 16 different values which includes `0`. That makes 65,536 different combination values. 
+> On a typical 10 keypad with 4 digit combination, you'll only get 10,000 different possible combinations. Or values 0000-9999<br>
+Because I've customized slots to go up to 15, it is essentially 16 different values which includes `0`. That makes 65,536 (16<sup>4</sup>) different combination values. 
 
-To enter the value `15,0,2,1` when the device is in the lock state, do the following...
+
+
+To enter the value `15,0,2,1` when the device is in the lock state, you would do the following...
 * `1st digit` - Press `Digit` key 15 times. Then press the `Enter` key. 
 * `2nd digit` - Press the `Enter` key which will accept the `digit` as `0`.
 * `3rd digit` - Press `Digit` key 2 times. Then press the `Enter` key.
 * `4th digit` - Press `Digit` key 1 time. Then press the `Enter` key. 
 
 At this point the FW will check to see if the entered value matches the `Unlock` value.
-  * This project only stores the `Unlock` value in RAM. It is up to the user to write their own driver to save the `Unlock` value in flash memory so it stays persistent.
+  > This project only stores the `Unlock` value in RAM. It is up to the user to write their own driver to save the `Unlock` value in flash memory so it stays persistent.
 
 
- 
+### Hardware 
+* NUCLEO-H723ZG
+* Normally open Contact switches. 
+  * I'm using a 5 button keypad with 5 independent I/O's with a common signal. I'm only using 2 of the 5 buttons.
