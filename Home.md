@@ -43,6 +43,8 @@ At this point the FW will check to see if the entered value matches the `Unlock`
   > This project only stores the `Unlock` value in RAM. It is up to the user to write their own driver to save the `Unlock` value in flash memory so it stays persistent.
 
 
+***
+
 ### Hardware 
 * NUCLEO-H723ZG
   * This board has 3 LED's while smaller NUCLEO 32/64 boards only have 1 LED. That is why I'm using this board for ease of use.
