@@ -45,5 +45,16 @@ At this point the FW will check to see if the entered value matches the `Unlock`
 
 ### Hardware 
 * NUCLEO-H723ZG
+  * This board has 3 LED's while smaller NUCLEO 32/64 boards only have 1 LED. That is why I'm using this board for ease of use.
 * Normally open Contact switches. 
   * I'm using a 5 button keypad with 5 independent I/O's with a common signal. I'm only using 2 of the 5 buttons.
+### Drivers
+* I'm using the `TimerCallback` driver to help debounce the buttons and to count the number of button presses.
+  * See the [YouTube](https://www.youtube.com/watch?v=o0qhmXR5LD0) video for other cool tricks with this `TimerCallback` driver.
+### Software
+* STM32CubeIDE v1.19.0 
+
+<br>
+
+***
+
