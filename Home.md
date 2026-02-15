@@ -17,7 +17,7 @@ For demonstration, I'm only lighting up 3 color LED's.
 ***
 
 
-The combination value can be customized from 1 `digit` to up to hmm, `4,294,967,296` `digits`, lol.<br>
+The combination value can be customized from 1 `digit` to up to lets say `4,294,967,296` `digits`, lol.<br>
 For this project demonstration, we'll use a 4 digit value. Each digit can have a value from 0-256 and does not have to be 0-9. 
 
 So lets say we customize our combination to be 4 digits, which is a typical keypad input amount, we can customize our lock value as `15,0,2,1` as shown below.
